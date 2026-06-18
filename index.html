@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Princewill's Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <nav class="nav-bar">
+          <a class="logo" href="#home">Princewill</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="hero-content" id="home">
+          <h1>Hello, I’m Princewill.</h1>
+          <p>I build modern, responsive websites with clean design and smooth user experiences.</p>
+          <a class="button button-primary" href="#projects">View Projects</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="projects" class="section">
+        <h2>Featured Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>Business Landing Page</h3>
+            <p>A polished landing page designed to convert visitors into customers with a clear call to action.</p>
+          </article>
+          <article class="project-card">
+            <h3>To-Do List App</h3>
+            <p>An interactive task manager with add, edit, and complete features to stay organized.</p>
+          </article>
+          <article class="project-card">
+            <h3>Blog Template</h3>
+            <p>A clean content-focused blog layout built for readability and easy customization.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <h2>Contact Me</h2>
+        <p>Have a project idea or want to work together? Send me a message and I’ll get back to you soon.</p>
+        <form id="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="User name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="user@example.com" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Send Message</button>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Princewill. Built with HTML, CSS, and JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
